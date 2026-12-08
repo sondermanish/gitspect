@@ -22,7 +22,6 @@
       "isDefault": true
     }
   ],
-  "staticUrlEnabled": false,
   "unpublishedApplicationDetail": {
     "appPositioning": {
       "type": "FIXED"
